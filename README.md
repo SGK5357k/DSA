@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/SGK5357k/DSA/tree/master/0053-maximum-subarray) |
+| [0191-number-of-1-bits](https://github.com/SGK5357k/DSA/tree/master/0191-number-of-1-bits) |
 ## Union-Find
 |  |
 | ------- |
@@ -81,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/SGK5357k/DSA/tree/master/0412-fizz-buzz) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/SGK5357k/DSA/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
