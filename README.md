@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/SGK5357k/DSA/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/SGK5357k/DSA/tree/master/0412-fizz-buzz) |
 | [1796-second-largest-digit-in-a-string](https://github.com/SGK5357k/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/SGK5357k/DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Sorting
@@ -70,4 +71,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/SGK5357k/DSA/tree/master/0011-container-with-most-water) |
+## Math
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/SGK5357k/DSA/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/SGK5357k/DSA/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
