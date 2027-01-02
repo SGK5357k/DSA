@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/SGK5357k/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/SGK5357k/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SGK5357k/DSA/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/SGK5357k/DSA/tree/master/0412-fizz-buzz) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/SGK5357k/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/SGK5357k/DSA/tree/master/0015-3sum) |
+| [0125-valid-palindrome](https://github.com/SGK5357k/DSA/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/SGK5357k/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/SGK5357k/DSA/tree/master/0344-reverse-string) |
 ## Greedy
