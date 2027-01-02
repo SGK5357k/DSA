@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/SGK5357k/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/SGK5357k/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SGK5357k/DSA/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/SGK5357k/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1796-second-largest-digit-in-a-string](https://github.com/SGK5357k/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## String
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/SGK5357k/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/SGK5357k/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SGK5357k/DSA/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/SGK5357k/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/SGK5357k/DSA/tree/master/0412-fizz-buzz) |
 | [1796-second-largest-digit-in-a-string](https://github.com/SGK5357k/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/SGK5357k/DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -97,4 +99,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/SGK5357k/DSA/tree/master/0191-number-of-1-bits) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/SGK5357k/DSA/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/SGK5357k/DSA/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
